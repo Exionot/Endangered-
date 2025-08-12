@@ -1,0 +1,103 @@
+nav {
+  position: sticky;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background-color: #27482E;
+  padding: 0px 2.5rem;
+  height: 90px;
+  width: 100%;
+}
+
+.logo_name{
+  display: flex;
+  margin-right: auto;
+  margin-left: 2rem;
+  align-items: center;
+}
+
+.logo_name h1 {
+  letter-spacing: 1;
+  text-transform: uppercase;
+  font-size: 2rem;
+  font-weight: 800;
+  color: #fff;
+  margin-left: 1rem;
+  
+}
+
+.nav__links {
+  list-style: none;
+  margin-right: 1rem;
+}
+
+.nav__links li {
+  display: inline-block;
+}
+
+.nav__links li a {
+  padding: 0px 13px;
+  text-decoration: none;
+  font-family: K2D, verdana;
+  font-weight: 800;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  color: #fff;
+  transition: all 0.2s ease;
+}
+
+.nav__links li a:hover, .foot_links li a:hover{
+  color: #57B56B;
+}
+
+/* footer */
+footer{
+  position: absolute;
+  bottom: 100;
+  left: 0;
+  right: 0;
+  background-color: #27482e;
+}
+
+.foot_top {
+	display: flex;
+	justify-content: center;
+	margin: 1rem 1rem;
+}
+
+.foot_top h1 {
+	letter-spacing: 1;
+	text-transform: uppercase;
+	font-size: 3rem;
+	font-weight: 800;
+	color: #fff;
+	margin-left: 1rem;
+	align-self: center;
+}
+
+.foot_links ul {
+	display: flex;
+	justify-content: center;
+	list-style: none;
+}
+
+.foot_links li {
+	margin: 1rem;
+}
+
+.foot_links a {
+	color: #fff;
+	font-size: 2rem;
+	font-weight: 500;
+	text-decoration: none;
+	transition: all 0.3s ease;
+}
+
+.foot_cred {
+	display: flex;
+	justify-content: center;
+	color: #fff;
+	font-size: 1.5rem;
+	font-weight: 400;
+	margin-bottom: 1rem;
+}

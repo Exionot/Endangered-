@@ -1,0 +1,8 @@
+.about-texts{
+	padding: 4rem;
+}
+
+
+.about-texts h1, .about-texts p{
+	font-size: 2.5rem;
+}
